@@ -54,19 +54,19 @@
     "release": "npm run test && npm run publish"
   },
   "peerDependencies": {
-    "handsontable": "^9.0.0"
+    "handsontable": "^16.1.1"
   },
   "dependencies": {
     "@angular/animations": "^9.0.0",
     "@angular/common": "^9.0.0",
     "@angular/compiler": "^9.0.0",
-    "@angular/core": "^9.0.0",
+    "@angular/core": "^20.3.12",
     "@angular/forms": "^9.0.0",
     "@angular/platform-browser": "^9.0.0",
     "@angular/platform-browser-dynamic": "^9.0.0",
     "@angular/router": "^9.0.0",
     "core-js": "^2.5.4",
-    "handsontable": "^9.0.0",
+    "handsontable": "^16.1.1",
     "rxjs": "~6.5.2",
     "zone.js": "~0.10.3"
   },
@@ -87,7 +87,7 @@
     "karma-coverage-istanbul-reporter": "~2.0.1",
     "karma-jasmine": "~2.0.1",
     "karma-jasmine-html-reporter": "~1.5.0",
-    "ng-packagr": "^9.0.0",
+    "ng-packagr": "^20.3.2",
     "npm-registry-fetch": "4.0.5",
     "protractor": "^7.0.0",
     "ts-node": "~9.0.0",
